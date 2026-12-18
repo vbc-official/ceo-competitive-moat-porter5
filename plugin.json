@@ -1,0 +1,17 @@
+{
+  "name": "ceo-competitive-moat-porter5",
+  "displayName": "Phân tích 5 áp lực cạnh tranh Porter và xây dựng lợi thế bền vững (Moat)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ceo-competitive-moat-porter5",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Phân tích 5 áp lực cạnh tranh Porter và xây dựng lợi thế bền vững (Moat) - Đánh giá cấu trúc hấp dẫn của ngành theo mô hình 5 áp lực cạnh tranh của Michael | AI Skill Chiến lược CEO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ceo-competitive-moat-porter5 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ceo-competitive-moat-porter5"
+  ]
+}
